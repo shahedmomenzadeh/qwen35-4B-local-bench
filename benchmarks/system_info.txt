@@ -1,0 +1,31 @@
+=== nvidia-smi ===
+Mon Nov 30 11:10:30 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.58.04              Driver Version: 596.21         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4060 ...    On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   47C    P8              1W /   80W |       8MiB /   8188MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+=== vllm --version ===
+0.34.0
+=== torch ===
+2.14.0+cu130 True NVIDIA GeForce RTX 4060 Laptop GPU
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       1.5Gi       5.3Gi       4.2Mi       1.0Gi       6.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+=== nproc ===
+16

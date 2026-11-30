@@ -1,0 +1,9 @@
+[project]
+name = "vllm-benchmark"
+version = "0.1.0"
+description = "Autonomous vLLM Benchmarking Suite for Qwen3.5-4B on RTX 4060 8GB"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "vllm",
+]
