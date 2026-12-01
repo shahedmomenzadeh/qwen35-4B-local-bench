@@ -98,6 +98,10 @@ source env.sh
 
 ---
 
+## Run on Google Colab (L4 24 GB) with an AI Agent
+
+[`AGENT.md`](AGENT.md) is a complete runbook for an autonomous agent running inside Colab: clone, install vLLM, benchmark **Qwen3.5-4B** and **Qwen3.5-9B** with concurrency 2/4/8/16/32 and longer contexts (1k/8k/16k inputs), run a single-variable optimization loop, generate plots/report, and push results. The runner is [`benchmarks/run_colab_l4.py`](benchmarks/run_colab_l4.py) (`--concurrency 2 4 8 16 32 --input-len N --max-model-len N`).
+
 ## Self-Contained Setup & Reproduction Guide
 
 Everything (Python `3.12`, `.venv/`, `uv` cache, HuggingFace models, Triton/Torch/FlashInfer/Matplotlib caches, logs, and results) is kept inside this repository directory.
